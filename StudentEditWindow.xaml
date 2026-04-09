@@ -1,0 +1,45 @@
+﻿<Window x:Class="Практика.StudentEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование студента" Height="350" Width="650"
+        WindowStartupLocation="CenterOwner" WindowStyle="ToolWindow"
+        ResizeMode="NoResize">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" Content="Фамилия:" Margin="5"/>
+        <TextBox x:Name="txtLastName" Grid.Row="0" Grid.Column="1" Margin="5"/>
+
+        <Label Grid.Row="1" Grid.Column="0" Content="Имя:" Margin="5"/>
+        <TextBox x:Name="txtFirstName" Grid.Row="1" Grid.Column="1" Margin="5"/>
+
+        <Label Grid.Row="2" Grid.Column="0" Content="Отчество:" Margin="5"/>
+        <TextBox x:Name="txtMiddleName" Grid.Row="2" Grid.Column="1" Margin="5"/>
+
+        <Label Grid.Row="3" Grid.Column="0" Content="Группа:" Margin="5"/>
+        <ComboBox x:Name="cmbGroup" Grid.Row="3" Grid.Column="1" Margin="5" DisplayMemberPath="Группа" SelectedValuePath="ID"/>
+
+        <Label Grid.Row="4" Grid.Column="0" Content="Форма обучения:" Margin="5"/>
+        <ComboBox x:Name="cmbStudyForm" Grid.Row="4" Grid.Column="1" Margin="5" DisplayMemberPath="Форма_обучения" SelectedValuePath="ID"/>
+
+        <Label Grid.Row="5" Grid.Column="0" Content="Год поступления:" Margin="5"/>
+        <TextBox x:Name="txtYear" Grid.Row="5" Grid.Column="1" Margin="5"/>
+
+        <StackPanel Grid.Row="6" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+            <Button x:Name="btnSave" Content="Сохранить" Width="80" Margin="5" Click="btnSave_Click"/>
+            <Button x:Name="btnCancel" Content="Отмена" Width="80" Margin="5" Click="btnCancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

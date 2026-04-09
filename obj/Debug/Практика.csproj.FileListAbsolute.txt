@@ -1,0 +1,17 @@
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\bin\Debug\Практика.exe.config
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\bin\Debug\Практика.exe
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\bin\Debug\Практика.pdb
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\Практика.csproj.AssemblyReference.cache
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\MainWindow.g.cs
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\App.g.cs
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\Практика_MarkupCompile.cache
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\MainWindow.baml
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\Практика.g.resources
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\Практика.Properties.Resources.resources
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\Практика.csproj.GenerateResource.cache
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\Практика.csproj.CoreCompileInputs.cache
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\Практика.exe
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\Практика.pdb
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\Практика.exe.config
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\StudentEditWindow.baml
+C:\Users\kutlu\OneDrive\Dokumente\Практика\Практика\obj\Debug\StudentEditWindow.g.cs
